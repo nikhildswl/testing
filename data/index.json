@@ -2,14 +2,14 @@
   "source": "UPSC",
   "source_name": "Union Public Service Commission",
   "source_url": "https://www.upsc.gov.in",
-  "scraped_at": "2026-12-29T14:44:04.649526+00:00",
+  "scraped_at": "2026-12-29T23:15:27.841640+00:00",
   "total_pages": 12,
-  "successful_pages": 5,
-  "failed_pages": 7,
+  "successful_pages": 4,
+  "failed_pages": 8,
   "total_documents": 0,
   "category_counts": {
-    "admit_cards": 5,
-    "other": 7
+    "admit_cards": 4,
+    "other": 8
   },
   "files": {
     "jobs": "jobs.json",
